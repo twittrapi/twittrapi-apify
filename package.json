@@ -22,7 +22,7 @@
     "e2e": "npm run build && node scripts/e2e.mjs"
   },
   "dependencies": {
-    "apify": "3.7.2",
+    "apify": "4.0.0",
     "twittrapi": "0.2.0"
   },
   "devDependencies": {
